@@ -113,3 +113,26 @@ Untuk penerapan langsung di kebun, klasifikasi kematangan `C1–C4` perlu didahu
     ├── chart_confusion_matrix.png
     ├── chart_per_class_f1.png
     └── chart_komputasi_tradeoff.png
+
+```
+---
+
+## Dataset & Lisensi
+
+Dataset citra berasal dari **Cocoa Maturity Dataset Filtered** oleh **Farhan Abdullah Yunus** melalui Roboflow Universe dengan lisensi [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+- **Sumber Dataset:** [https://universe.roboflow.com/farhan-abdullah-yunus/cocoa-maturity-dataset-filtered](https://universe.roboflow.com/farhan-abdullah-yunus/cocoa-maturity-dataset-filtered)
+- **Modifikasi:** Pembagian *stratified* 70:15:15 dan augmentasi citra *on-the-fly* selama pelatihan.
+
+```bibtex
+@misc{ cocoa-maturity-dataset-filtered_dataset,
+  title = { Cocoa Maturity Dataset Filtered Dataset },
+  type = { Open Source Dataset },
+  author = { Farhan Abdullah Yunus },
+  howpublished = { \url{ https://universe.roboflow.com/farhan-abdullah-yunus/cocoa-maturity-dataset-filtered } },
+  url = { https://universe.roboflow.com/farhan-abdullah-yunus/cocoa-maturity-dataset-filtered },
+  journal = { Roboflow Universe },
+  publisher = { Roboflow },
+  year = { 2024 },
+  month = { oct }
+}
